@@ -1,0 +1,7 @@
+<EditorModeCfg>
+  <!--editorMode:1打开Editor模式；-->
+  <!--missionType:任务类型选择；-->
+  <!--模式说明 1,Clean; 2,坚持时间； 3，Npc资源； 4，NPC救援； 5，Boss； 6，日常-->
+  <!--cameraRoam：1打开开场镜头巡游-->
+  <EditorMode editorMode="0" missionType="5" cameraRoam="0" />
+</EditorModeCfg>

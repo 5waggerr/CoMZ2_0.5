@@ -1,0 +1,31 @@
+<MainQuestDifficultyCfg>
+  <MainQuestDifficulty level="1" playerHp="400" playerDps="10" weaponDps="30" killTime="0.5" deathTime="35" comboVal="1" reward="1000" finishReward="500"/>
+  <MainQuestDifficulty level="2" playerHp="450" playerDps="15" weaponDps="60" killTime="0.5" deathTime="35" comboVal="1" reward="1200" finishReward="600"/>
+  <MainQuestDifficulty level="3" playerHp="500" playerDps="20" weaponDps="90" killTime="0.9" deathTime="35" comboVal="1" reward="1500" finishReward="700"/>
+  <MainQuestDifficulty level="4" playerHp="550" playerDps="25" weaponDps="120" killTime="0.9" deathTime="35" comboVal="1" reward="1300" finishReward="800"/>  
+  <MainQuestDifficulty level="5" playerHp="600" playerDps="30" weaponDps="150" killTime="1" deathTime="35" comboVal="1.2" reward="1500" finishReward="900"/>
+  <MainQuestDifficulty level="6" playerHp="650" playerDps="35" weaponDps="180" killTime="1.2" deathTime="30" comboVal="1.2" reward="2000" finishReward="1000"/>  
+  <MainQuestDifficulty level="7" playerHp="700" playerDps="40" weaponDps="210" killTime="1.2" deathTime="30" comboVal="1.2" reward="1800" finishReward="1200"/>
+  <MainQuestDifficulty level="8" playerHp="750" playerDps="45" weaponDps="240" killTime="1.7" deathTime="30" comboVal="1.2" reward="3000" finishReward="1400"/>  
+  <MainQuestDifficulty level="9" playerHp="800" playerDps="50" weaponDps="270" killTime="1.7" deathTime="30" comboVal="1.2" reward="2500" finishReward="1600"/>
+  <MainQuestDifficulty level="10" playerHp="850" playerDps="55" weaponDps="350" killTime="1.7" deathTime="25" comboVal="1.2" reward="3000" finishReward="1800"/>  
+  <MainQuestDifficulty level="11" playerHp="900" playerDps="60" weaponDps="400" killTime="1.8" deathTime="25" comboVal="1.44" reward="4000" finishReward="2000"/>
+  <MainQuestDifficulty level="12" playerHp="950" playerDps="65" weaponDps="450" killTime="1.8" deathTime="25" comboVal="1.44" reward="3500" finishReward="2300"/>  
+  <MainQuestDifficulty level="13" playerHp="1000" playerDps="70" weaponDps="500" killTime="1.8" deathTime="25" comboVal="1.44" reward="3800" finishReward="2600"/>
+  <MainQuestDifficulty level="14" playerHp="1100" playerDps="75" weaponDps="550" killTime="2.5" deathTime="20" comboVal="1.44" reward="4500" finishReward="2900"/>  
+  <MainQuestDifficulty level="15" playerHp="1200" playerDps="80" weaponDps="600" killTime="2.6" deathTime="20" comboVal="1.44" reward="6000" finishReward="3200"/>
+  <MainQuestDifficulty level="16" playerHp="1300" playerDps="85" weaponDps="650" killTime="2.7" deathTime="20" comboVal="1.44" reward="5000" finishReward="3500"/>  
+  <MainQuestDifficulty level="17" playerHp="1400" playerDps="90" weaponDps="700" killTime="2.8" deathTime="20" comboVal="1.44" reward="7000" finishReward="3800"/>
+  <MainQuestDifficulty level="18" playerHp="1500" playerDps="95" weaponDps="750" killTime="2.9" deathTime="20" comboVal="1.44" reward="8000" finishReward="4100"/>  
+  <MainQuestDifficulty level="19" playerHp="1600" playerDps="100" weaponDps="800" killTime="3.0" deathTime="18" comboVal="1.44" reward="10000" finishReward="4400"/>
+  <MainQuestDifficulty level="20" playerHp="1700" playerDps="110" weaponDps="950" killTime="4.1" deathTime="18" comboVal="2.16" reward="9000" finishReward="4700"/>  
+  <MainQuestDifficulty level="21" playerHp="1800" playerDps="120" weaponDps="1000" killTime="4.2" deathTime="18" comboVal="2.16" reward="10000" finishReward="5000"/>
+  <MainQuestDifficulty level="22" playerHp="1900" playerDps="130" weaponDps="1050" killTime="4.2" deathTime="18" comboVal="2.16" reward="12000" finishReward="5500"/>  
+  <MainQuestDifficulty level="23" playerHp="2000" playerDps="140" weaponDps="1100" killTime="4.2" deathTime="16" comboVal="2.16" reward="15000" finishReward="6000"/>
+  <MainQuestDifficulty level="24" playerHp="2100" playerDps="150" weaponDps="1150" killTime="4.2" deathTime="16" comboVal="2.16" reward="13000" finishReward="6500"/>  
+  <MainQuestDifficulty level="25" playerHp="2200" playerDps="160" weaponDps="1200" killTime="4.2" deathTime="16" comboVal="2.16" reward="14000" finishReward="7000"/>
+  <MainQuestDifficulty level="26" playerHp="2300" playerDps="170" weaponDps="1250" killTime="4.2" deathTime="10" comboVal="2.16" reward="19000" finishReward="7500"/>  
+  <MainQuestDifficulty level="27" playerHp="2400" playerDps="180" weaponDps="1300" killTime="4.2" deathTime="10" comboVal="2.16" reward="16000" finishReward="8000"/>
+  <MainQuestDifficulty level="28" playerHp="2500" playerDps="190" weaponDps="1350" killTime="4.2" deathTime="10" comboVal="2.16" reward="18000" finishReward="8500"/>  
+  <MainQuestDifficulty level="29" playerHp="2600" playerDps="200" weaponDps="1400" killTime="5.0" deathTime="10" comboVal="2.16" reward="20000" finishReward="9000"/>
+</MainQuestDifficultyCfg>

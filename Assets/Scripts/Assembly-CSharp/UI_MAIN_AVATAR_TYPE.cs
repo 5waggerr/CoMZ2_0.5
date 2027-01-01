@@ -1,0 +1,9 @@
+public enum UI_MAIN_AVATAR_TYPE
+{
+	TYPE_NONE = -1,
+	TYPE_MIKE = 3,
+	TYPE_SWAT = 2,
+	TYPE_COWBOY = 4,
+	TYPE_JOE = 0,
+	TYPE_DOCTOR = 1
+}

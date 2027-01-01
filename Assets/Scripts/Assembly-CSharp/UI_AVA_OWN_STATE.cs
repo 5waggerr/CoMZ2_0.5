@@ -1,0 +1,7 @@
+public enum UI_AVA_OWN_STATE
+{
+	STATE_NONE = -2,
+	STATE_LOCK = 0,
+	STATE_UNLOCK = 1,
+	STATE_OWN = 2
+}

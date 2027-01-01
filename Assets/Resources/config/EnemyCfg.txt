@@ -1,0 +1,53 @@
+<EnemyConfig>
+  <!--标准怪物收益参数-->
+  <StandardMonster paraA="-677.0228519" paraB="-15.83599419" paraC="200" paraK="-0.5"/>
+  <!--各个模式怪物收益倍率-->
+  <MissionMonsterReward ratioMain="1" ratioSide="0.7" ratioDailyA="1" ratioDailyB="4" />
+  <!--各个模式收益倍率-->
+  <MissionFinishReward ratioSide="0.7" ratioDailyA="1" ratioDailyB="4" ratioDailyVoucherA="1" ratioDailyVoucherB="4" ratioDailyVoucherBase="30" />
+  <!--标准怪物数量参数-->
+  <StandardMonsterCount levelRange="1" base="20" para="1.111111111" />
+  <StandardMonsterCount levelRange="10" base="30" para="1" />
+  <StandardMonsterCount levelRange="20" base="40" para="1" />
+  <StandardMonsterCount levelRange="30" base="50" para="0.176470588" />
+  <StandardMonsterCount levelRange="200" base="80" para="0" />
+  
+  <!--怪物配置-->
+  <Monster name="Zombie" viewRange="20" attackRange="1.5" walkSpeed="2.8" attackFrequency="1.6" missionWeight="1" 
+           hpRatio="1" damRatio="0.8" rewardRatio="0.8" priority="Hostage">
+    <Ex speedUpRatio="1.7"/>
+  </Monster>
+  <Monster name="Nurse" viewRange="20" attackRange="7.0" walkSpeed="2.6" attackFrequency="1.7" missionWeight="2" 
+           hpRatio="0.8" damRatio="1" rewardRatio="1" priority="Hostage">
+  </Monster>
+  <Monster name="Boomer" viewRange="20" attackRange="1.5" walkSpeed="4" attackFrequency="1" missionWeight="3"
+           hpRatio="1.2" damRatio="3.5" rewardRatio="2.5" priority="Hostage">
+    <Ex speedUpRatio="1.5"/>
+  </Monster>
+  <Monster name="BoomerTimer" viewRange="20" attackRange="1.5" walkSpeed="5" attackFrequency="1" missionWeight="3"
+           hpRatio="1.2" damRatio="2.5" rewardRatio="0" priority="Hostage">
+    <Ex LifeTime="5" speedUpRatio="1.5"/>
+  </Monster>
+  <Monster name="Clown" viewRange="10" attackRange="1.5" walkSpeed="3.5" attackFrequency="0.8" missionWeight="3"
+           hpRatio="2.2" damRatio="1.8" rewardRatio="1.8" priority="Hostage">
+    <Ex specailAttackRange="10" damageRatio="1.5"/>
+  </Monster>
+  <Monster name="Crow" viewRange="10" attackRange="1.5" walkSpeed="5" attackFrequency="1" missionWeight="3"
+           hpRatio="0.5" damRatio="2.2" rewardRatio="2.2" priority="Hostage">
+    <Ex rushSpeed="20"/>
+  </Monster>
+  <Monster name="FatCook" viewRange="10" attackRange="2" walkSpeed="4" attackFrequency="2.2" missionWeight="5"
+           hpRatio="15" damRatio="2" rewardRatio="5" priority="Hostage">
+    <Ex comboAttackTime="5" comboRestTime="3" injuredPercent="0.05" damageRatioSkillAttack="3" damageRatioCombo="1.5" summonCDTime="10"/>
+  </Monster>
+  <Monster name="Haoke_A" viewRange="10" attackRange="2" walkSpeed="4.5" attackFrequency="2.9" missionWeight="5"
+       hpRatio="15" damRatio="2" rewardRatio="5" priority="Hostage">
+    <Ex rushSpeedRatio="4" rushRange="15" rushCDTime="10" rushDmgRatio="2" summonRange="12" summonCDTime="10" summonDmgRatio="2"
+        tankRange="10" tankCDTime="8" tankDmgRatio="2" injuredPercent="0.05" />
+  </Monster>
+  <Monster name="Haoke_B" viewRange="10" attackRange="2" walkSpeed="5" attackFrequency="2.9" missionWeight="5"
+         hpRatio="18" damRatio="2" rewardRatio="8" priority="Hostage">
+    <Ex rushSpeedRatio="4.5" rushRange="12" rushCDTime="8" rushDmgRatio="2.5" summonRange="10" summonCDTime="6" summonDmgRatio="2" 
+        tankRange="20" tankCDTime="8" tankDmgRatio="2" injuredPercent="0.05" />
+  </Monster>
+</EnemyConfig>

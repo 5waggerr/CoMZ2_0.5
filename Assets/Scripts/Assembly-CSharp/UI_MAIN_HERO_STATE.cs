@@ -1,0 +1,9 @@
+public enum UI_MAIN_HERO_STATE
+{
+	STATE_NONE = 0,
+	STATE_IDLE_A = 1,
+	STATE_IDLE_B = 2,
+	STATE_IDLE_C = 3,
+	STATE_IDLE_D = 4,
+	STATE_IDLE_E = 5
+}

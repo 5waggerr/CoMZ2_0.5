@@ -1,0 +1,57 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1001 &100100000
+Prefab:
+  serializedVersion: 2
+  m_ObjectHideFlags: 1
+  m_Modification:
+    m_TransformParent: {fileID: 0}
+    m_Modifications: []
+    m_RemovedComponents: []
+  m_ParentPrefab: {fileID: 0}
+  m_RootGameObject: {fileID: 1887393746611290}
+  m_IsPrefabParent: 1
+  m_IsExploded: 0
+--- !u!1 &1887393746611290
+GameObject:
+  serializedVersion: 4
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 100100000}
+  m_Component:
+  - 4: {fileID: 4963399028956712}
+  - 114: {fileID: 114189792834372212}
+  m_Layer: 0
+  m_Name: Nurse
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &4963399028956712
+Transform:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 100100000}
+  m_GameObject: {fileID: 1887393746611290}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_Children: []
+  m_Father: {fileID: 0}
+--- !u!114 &114189792834372212
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 100100000}
+  m_GameObject: {fileID: 1887393746611290}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: dbda731b0e4b97a05d8246238dbe5de5, type: 3}
+  m_Name:
+  Instance: {fileID: 1373239232884313, guid: a9f3779b447ae5f48af3c8c9206bfc12, type: 2}
+  Accessory:
+  - {fileID: 1078370730223553, guid: 8a0ad6bd7bc59f64c84f3bd2935dad67, type: 2}
+  - {fileID: 1139921326448566, guid: 77efdc766f8c0a547a9dbedc132247d5, type: 2}
+  - {fileID: 1972559859702300, guid: a27242e41955a2048b12d362dbc57a1d, type: 2}
+  - {fileID: 1237208033654467, guid: b942cbfd80de1b245bf8bc63bfcb3d9b, type: 2}

@@ -1,0 +1,32 @@
+<GameProbsCfg>
+  <!--剧情碎片,相同level的weight和大于等于10,开启下一level,image表示该道具在UI中显示的图片名-->
+  <GameStory name="story_1_1" level="1" weight="5" image="fgr" />
+  <GameStory name="story_1_2" level="1" weight="5" image="fgr" />
+  <GameStory name="story_2_1" level="2" weight="3" image="fgr" />
+  <GameStory name="story_2_2" level="2" weight="3" image="fgr" />
+  <GameStory name="story_2_3" level="2" weight="5" image="fgr" />
+  <!--武器组合零件,相同武器的weight和大宇等于10解锁该武器-->
+  <WeaponFragment name="AK47_1" weapon="AK47" weight="4" image="AK47_1" />
+  <WeaponFragment name="AK47_2" weapon="AK47" weight="4" image="AK47_2" />
+  <WeaponFragment name="AK47_3" weapon="AK47" weight="4" image="AK47_3" />
+  <WeaponFragment name="RPG_1" weapon="RPG" weight="4" image="RPG_1" />
+  <WeaponFragment name="RPG_2" weapon="RPG" weight="4" image="RPG_2" />
+  <WeaponFragment name="RPG_3" weapon="RPG" weight="4" image="RPG_3" />  
+  <WeaponFragment name="M16_1" weapon="M16" weight="4" image="M16_1" />
+  <WeaponFragment name="M16_2" weapon="M16" weight="4" image="M16_2" />
+  <WeaponFragment name="M16_3" weapon="M16" weight="4" image="M16_3" />  
+  <WeaponFragment name="Winchester1200_1" weapon="Winchester1200" weight="4" image="Winchester1200_1" />
+  <WeaponFragment name="Winchester1200_2" weapon="Winchester1200" weight="4" image="Winchester1200_2" />
+  <WeaponFragment name="Winchester1200_3" weapon="Winchester1200" weight="4" image="Winchester1200_3" />  
+  <WeaponFragment name="Xm1014_1" weapon="Xm1014" weight="4" image="Xm1014_1" />
+  <WeaponFragment name="Xm1014_2" weapon="Xm1014" weight="4" image="Xm1014_2" />
+  <WeaponFragment name="Xm1014_3" weapon="Xm1014" weight="4" image="Xm1014_3" />    
+  <WeaponFragment name="Gatlin_1" weapon="Gatlin" weight="4" image="Gatlin_1" />
+  <WeaponFragment name="Gatlin_2" weapon="Gatlin" weight="4" image="Gatlin_2" />
+  <WeaponFragment name="Gatlin_3" weapon="Gatlin" weight="4" image="Gatlin_3" />      
+  <WeaponFragment name="PGM_1" weapon="PGM" weight="4" image="PGM_1" />
+  <WeaponFragment name="PGM_2" weapon="PGM" weight="4" image="PGM_2" />
+  <WeaponFragment name="PGM_3" weapon="PGM" weight="4" image="PGM_3" />           
+  <!--武器升级零件,weight决定掉落，范围1到10-->
+  <WeaponIntensifier name="rpg_up" weapon="RPG" weight="4" image="fgr" />
+</GameProbsCfg>

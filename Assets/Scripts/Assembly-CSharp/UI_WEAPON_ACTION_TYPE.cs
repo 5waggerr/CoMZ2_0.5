@@ -1,0 +1,9 @@
+public enum UI_WEAPON_ACTION_TYPE
+{
+	TYPE_NONE = 0,
+	TYPE_AK47 = 1,
+	TYPE_MP5 = 2,
+	TYPE_GATLIN = 3,
+	TYPE_XM1014 = 4,
+	TYPE_RPG = 5
+}

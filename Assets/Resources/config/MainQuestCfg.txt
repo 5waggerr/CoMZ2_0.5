@@ -1,0 +1,28 @@
+<MainQuestCfg>
+  <!--模式说明 1,Clean; 2,坚持时间； 3，Npc资源； 4，NPC救援； 5，Boss； 6，日常-->
+  <!--主线掉落,Prob项的name指定掉落物品名-->
+  <!--MainQuest level="1" scene="Church" mode="1" boss="0" comment="Kill all zombies!"  /-->
+  <MainQuest level="1" scene="Church" mode="1" boss="0" comment="Grab your gun and get ready for a killing rage!"  />
+  <MainQuest level="2" scene="COM2_ZERO_1" mode="4" boss="0" comment="This place has been overrun. Take the civilian to safety." prob="Winchester1200_1|Winchester1200_2" />
+  <MainQuest level="3" scene="Depot" mode="5" boss="FatCook" comment="A mighty boss finally takes the stage. Finish it off at full strength!" prob="Winchester1200_3" />
+  <MainQuest level="4" scene="COM2_EASY_1" mode="4" boss="0" comment="Your friend has been surrounded by zombies. Rescue him now!" avatar="Mike" />
+  <MainQuest level="5" scene="Depot" mode="2" boss="0" comment="Survive massive waves of zombies!" prob="M16_1|M16_2" />
+  <MainQuest level="6" scene="Church" mode="5" boss="Haoke_A" comment="A mighty boss finally takes the stage. Finish it off at full strength!" prob="M16_3" />
+  <MainQuest level="7" scene="Depot" mode="1" boss="0" comment="Grab your gun and get ready for a killing rage!" prob="Xm1014_1" />  
+  <MainQuest level="8" scene="Church" mode="5" boss="FatCook" comment="A mighty boss finally takes the stage. Finish it off at full strength!" prob="Xm1014_2|Xm1014_3" />
+  <MainQuest level="9" scene="COM2_KILL_1" mode="3" boss="0" comment="Our supplies were taken by zombies. Get them back!" prob="AK47_1" />
+  <MainQuest level="10" scene="Church" mode="1" boss="0" comment="Grab your gun and get ready for a killing rage!" prob="AK47_2" />
+  <MainQuest level="11" scene="Depot" mode="5" boss="Haoke_B" comment="A mighty boss finally takes the stage. Finish it off at full strength!" prob="AK47_3" />
+  <MainQuest level="12" scene="COM2_NORMAL_1" mode="4" boss="0" comment="Your friend has been surrounded by zombies. Rescue him now!" avatar="Cowboy"/>
+  <MainQuest level="13" scene="Depot" mode="2" boss="0" comment="Survive massive waves of zombies!" prob="Gatlin_1" />
+  <MainQuest level="14" scene="Church" mode="3" boss="0" comment="Our supplies were taken by zombies. Get them back!" prob="Gatlin_2" />
+  <MainQuest level="15" scene="Depot" mode="5" boss="FatCook" comment="A mighty boss finally takes the stage. Finish it off at full strength!" prob="Gatlin_3" />
+  <MainQuest level="16" scene="COM2_NORMAL_2" mode="4" boss="0" comment="Rescue the victim!" avatar="Swat" />
+  <MainQuest level="17" scene="Depot" mode="1" boss="0" comment="Grab your gun and get ready for a killing rage!" prob="RPG_1" />  
+  <MainQuest level="18" scene="Church" mode="2" boss="0" comment="Survive massive waves of zombies!" prob="RPG_2" />
+  <MainQuest level="19" scene="Depot" mode="5" boss="Haoke_A" comment="A mighty boss finally takes the stage. Finish it off at full strength!" prob="RPG_3" />  
+  <MainQuest level="20" scene="COM2_NORMAL_3" mode="4" boss="0" comment="Your friend has been surrounded by zombies. Rescue him now!" avatar="Doctor" />
+  <MainQuest level="21" scene="Depot" mode="4" boss="0" comment="Rescue the victim!" prob="PGM_1" />  
+  <MainQuest level="22" scene="COM2_KILL_1" mode="3" boss="0" comment="Our supplies were taken by zombies. Get them back!" prob="PGM_2" />
+  <MainQuest level="23" scene="Depot" mode="5" boss="FatCook" comment="A mighty boss finally takes the stage. Finish it off at full strength!" prob="PGM_3" />   
+</MainQuestCfg>

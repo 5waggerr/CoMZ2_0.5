@@ -1,0 +1,56 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1001 &100100000
+Prefab:
+  serializedVersion: 2
+  m_ObjectHideFlags: 1
+  m_Modification:
+    m_TransformParent: {fileID: 0}
+    m_Modifications: []
+    m_RemovedComponents: []
+  m_ParentPrefab: {fileID: 0}
+  m_RootGameObject: {fileID: 1988700749024333}
+  m_IsPrefabParent: 1
+  m_IsExploded: 0
+--- !u!1 &1988700749024333
+GameObject:
+  serializedVersion: 4
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 100100000}
+  m_Component:
+  - 4: {fileID: 4015311168474587}
+  - 114: {fileID: 114711897662118579}
+  m_Layer: 0
+  m_Name: Winchester1200
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &4015311168474587
+Transform:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 100100000}
+  m_GameObject: {fileID: 1988700749024333}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_Children: []
+  m_Father: {fileID: 0}
+--- !u!114 &114711897662118579
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 100100000}
+  m_GameObject: {fileID: 1988700749024333}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: dbda731b0e4b97a05d8246238dbe5de5, type: 3}
+  m_Name:
+  Instance: {fileID: 1163726416607845, guid: 5ffd54262c5d4b142bd072493fd4b73b, type: 2}
+  Accessory:
+  - {fileID: 1409942347531964, guid: 28fc2d1a5f295554080ac4dff893953d, type: 2}
+  - {fileID: 1671979696788813, guid: 2bba5fb0bd0e86c4d9e0eab5b194b1f9, type: 2}
+  - {fileID: 1740960826033888, guid: f029e5448b9e99743a6f785449421b82, type: 2}

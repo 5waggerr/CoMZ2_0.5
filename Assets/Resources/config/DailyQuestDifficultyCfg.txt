@@ -1,0 +1,15 @@
+<DailyQuestDifficultyCfg>
+
+  <DailyQuestHpDifficulty levelRange="1" hpN="1" hpParaA="12" hpParaB="5.68" />
+  <DailyQuestHpDifficulty levelRange="20" hpN="2" hpParaA="120" hpParaB="11" />
+  <DailyQuestHpDifficulty levelRange="50" hpN="3" hpParaA="450" hpParaB="15" />
+  <DailyQuestHpDifficulty levelRange="100" hpN="4" hpParaA="1200" hpParaB="18" />
+  <DailyQuestHpDifficulty levelRange="200" hpN="5" hpParaA="3000" hpParaB="15" />
+
+  <DailyQuestDmgDifficulty levelRange="1" dmgN="1" dmgParaA="35" dmgParaB="-0.526" />
+  <DailyQuestDmgDifficulty levelRange="20" dmgN="2" dmgParaA="30" dmgParaB="-0.33" />
+  <DailyQuestDmgDifficulty levelRange="50" dmgN="3" dmgParaA="20" dmgParaB="-0.1" />
+  <DailyQuestDmgDifficulty levelRange="100" dmgN="4" dmgParaA="15" dmgParaB="-0.07" />
+  <DailyQuestDmgDifficulty levelRange="200" dmgN="5" dmgParaA="10" dmgParaB="0.4" />
+  
+</DailyQuestDifficultyCfg>

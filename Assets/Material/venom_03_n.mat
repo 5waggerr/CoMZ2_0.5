@@ -1,0 +1,31 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!21 &2100000
+Material:
+  serializedVersion: 3
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_Name: venom_03_n
+  m_Shader: {fileID: 4800000, guid: 327d886ee7b45a349b5fdb694f00ed49, type: 3}
+  m_ShaderKeywords: []
+  m_SavedProperties:
+    serializedVersion: 2
+    m_TexEnvs:
+    - first:
+        name: _MainTex
+      second:
+        m_Texture: {fileID: 2800000, guid: ba4db16e14585174b856958d2af32bdd, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    m_Floats:
+    - first:
+        name: _ZOffset
+      second: 0
+    m_Colors:
+    - first:
+        name: _Color
+      second: {r: 0.65796894, g: 1, b: 0.1567164, a: 0.5647059}
+    - first:
+        name: _AtmoColor
+      second: {r: 0.68431836, g: 0.8283582, b: 0.222544, a: 1}

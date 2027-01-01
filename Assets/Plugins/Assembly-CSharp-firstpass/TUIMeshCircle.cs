@@ -1,0 +1,160 @@
+using System.Collections.Generic;
+using UnityEngine;
+
+[RequireComponent(typeof(MeshRenderer))]
+[RequireComponent(typeof(MeshFilter))]
+[ExecuteInEditMode]
+public class TUIMeshCircle : TUINeedUpdateBase
+{
+	public string m_texture;
+
+	// 0x31694
+	public Color m_color = Color.white;
+
+	public float m_radius = 50f;
+
+	public int m_sectors = 15;
+
+	public Vector2 m_textureOffset;
+
+	protected MeshFilter meshFilter;
+
+	protected MeshRenderer meshRender;
+
+	public TUITextureInfo texInfo
+	{
+		// 0x31714
+		get
+		{
+			TUI component = base.transform.root.gameObject.GetComponent<TUI>();
+			if (null != component && m_texture != null)
+			{
+				return component.GetTextureInfo(m_texture);
+			}
+			return null;
+		}
+	}
+
+	public string texture
+	{
+		// 0x317b4
+		set
+		{
+			if (m_texture != value)
+			{
+				m_texture = value;
+				base.NeedUpdate = true;
+			}
+		}
+	}
+
+	public Color color
+	{
+		// 0x3180c
+		get
+		{
+			return m_color;
+		}
+		// 0x31888
+		set
+		{
+			if (m_color != value)
+			{
+				base.NeedUpdate = true;
+				m_color = value;
+			}
+		}
+	}
+
+	// 0x31958
+	public void Start()
+	{
+		meshFilter = base.gameObject.GetComponent<MeshFilter>();
+		meshRender = base.gameObject.GetComponent<MeshRenderer>();
+		meshFilter.sharedMesh = new Mesh();
+		meshFilter.sharedMesh.hideFlags = HideFlags.DontSave;
+		meshRender.castShadows = false;
+		meshRender.receiveShadows = false;
+		UpdateMesh();
+	}
+
+	// 0x31a64
+	private void OnDestroy()
+	{
+		if ((bool)meshFilter && (bool)meshFilter.sharedMesh)
+		{
+			Object.DestroyImmediate(meshFilter.sharedMesh);
+		}
+	}
+
+	// 0x31ad0
+	private void LateUpdate()
+	{
+		UpdateMesh();
+	}
+
+	// 0x31b10
+	public void ForceUpdate()
+	{
+		base.NeedUpdate = true;
+		UpdateMesh();
+	}
+
+	// 0x31b58
+	public virtual void UpdateMesh()
+	{
+		if (meshFilter == null || meshRender == null || !base.NeedUpdate)
+		{
+			return;
+		}
+		base.NeedUpdate = false;
+		if (null == texInfo || null == texInfo.material || null == texInfo.material.mainTexture)
+		{
+			meshFilter.sharedMesh.Clear();
+			return;
+		}
+		Material material = texInfo.material;
+		Rect rect = texInfo.rect;
+		meshRender.sharedMaterial = material;
+		float num = (float)material.mainTexture.width * 1f;
+		float num2 = (float)material.mainTexture.height * 1f;
+		Vector4 zero = Vector4.zero;
+		zero = new Vector4(rect.xMin / num, 1f - rect.yMin / num2, rect.xMax / num, 1f - rect.yMax / num2);
+		Vector2 vector = new Vector2((zero.z - zero.x) / 2f, (zero.w - zero.y) / 2f);
+		Vector2 vector2 = new Vector2((zero.z + zero.x) / 2f, (zero.w + zero.y) / 2f);
+		List<Vector3> list = new List<Vector3>();
+		List<Vector2> list2 = new List<Vector2>();
+		List<Color> list3 = new List<Color>();
+		List<int> list4 = new List<int>();
+		list.Add(new Vector3(0f, 0f, 0f));
+		list2.Add(vector2);
+		list3.Add(m_color);
+		float num3 = 360f / (float)m_sectors * 0.017453292f;
+		for (int i = 0; i < m_sectors; i++)
+		{
+			float f = num3 * (float)i;
+			float x = Mathf.Cos(f) * m_radius;
+			float y = Mathf.Sin(f) * m_radius;
+			list.Add(new Vector3(x, y, 0f));
+			list2.Add(vector2 + new Vector2(vector.x * Mathf.Cos(f), vector.y * (0f - Mathf.Sin(f))));
+			list3.Add(m_color);
+			if (i != 0)
+			{
+				list4.Add(0);
+				list4.Add(list.Count - 1);
+				list4.Add(list.Count - 2);
+				if (i == m_sectors - 1)
+				{
+					list4.Add(0);
+					list4.Add(1);
+					list4.Add(list.Count - 1);
+				}
+			}
+		}
+		meshFilter.sharedMesh.Clear();
+		meshFilter.sharedMesh.vertices = list.ToArray();
+		meshFilter.sharedMesh.uv = list2.ToArray();
+		meshFilter.sharedMesh.colors = list3.ToArray();
+		meshFilter.sharedMesh.triangles = list4.ToArray();
+	}
+}

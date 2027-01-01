@@ -1,0 +1,4 @@
+<NPCConfig>
+  <NPC name="follower" walkSpeed="2.6" hpRatio="1.5" />
+  <NPC name="worker" walkSpeed="2.6" hpRatio="1.5" />
+</NPCConfig>

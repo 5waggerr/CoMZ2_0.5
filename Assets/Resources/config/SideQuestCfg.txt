@@ -1,0 +1,94 @@
+<SideQuestCfg>
+  <!--清理任务关卡-->
+  <CleanQuest comment="Grab your gun and get ready for a killing rage!" >
+    <scene name="Church" />
+    <scene name="Depot" />
+    <scene name="COM2_KILL_1" />	
+  </CleanQuest>
+  <!--时间任务关卡-->
+  <TimeQuest comment="Survive massive waves of zombies!" >
+    <scene name="Church" />
+    <scene name="Depot" />
+    <scene name="COM2_KILL_1" />		
+  </TimeQuest>
+  <!--资源任务关卡-->
+  <NpcResQuest comment="Our supplies were taken by zombies. Get them back!" >
+    <scene name="Church" />
+    <scene name="Depot" />
+    <scene name="COM2_KILL_1" />	
+  </NpcResQuest>
+  <!--营救任务关卡-->
+  <NpcConvoyQuest comment="This place has been overrun. Take the civilian to safety." >
+    <scene name="Church" />
+    <scene name="Depot" />
+  </NpcConvoyQuest>
+  <!--Boss任务关卡-->
+  <BossQuest comment="A mighty boss finally takes the stage. Finish it off at full strength!" >
+    <scene name="Church" />
+    <scene name="Depot" />
+  </BossQuest>
+  <!--日常任务关卡-->
+  <DailyQuest comment="Grab your gun and get ready for a killing rage!" >
+    <scene name="Church" />
+    <scene name="Depot" />
+  </DailyQuest>
+
+  <!--模式说明 1,Clean; 2,坚持时间； 3，Npc资源； 4，NPC救援； 5，Boss； 6，日常-->
+  <!--支线顺序-->
+  <SideQuest mode="1" />
+  <SideQuest mode="2" />
+  <SideQuest mode="3" />
+  <SideQuest mode="1" />
+  <SideQuest mode="2" />
+  <SideQuest mode="3" />    
+  <SideQuest mode="4" scene="COM2_EASY_1"/>  
+  <SideQuest mode="5" />
+  <SideQuest mode="1" />
+  <SideQuest mode="2" />
+  <SideQuest mode="3" />
+  <SideQuest mode="1" />
+  <SideQuest mode="2" />
+  <SideQuest mode="3" />    
+  <SideQuest mode="4" scene="COM2_EASY_2"/>  
+  <SideQuest mode="5" />  
+  <SideQuest mode="1" />
+  <SideQuest mode="2" />
+  <SideQuest mode="3" />
+  <SideQuest mode="1" />
+  <SideQuest mode="2" />
+  <SideQuest mode="3" />    
+  <SideQuest mode="4" scene="COM2_EASY_3"/>  
+  <SideQuest mode="5" />
+  <SideQuest mode="1" />
+  <SideQuest mode="2" />
+  <SideQuest mode="3" />
+  <SideQuest mode="1" />
+  <SideQuest mode="2" />
+  <SideQuest mode="3" />    
+  <SideQuest mode="4" scene="COM2_NORMAL_1"/>  
+  <SideQuest mode="5" />   
+  <SideQuest mode="1" />
+  <SideQuest mode="2" />
+  <SideQuest mode="3" />
+  <SideQuest mode="1" />
+  <SideQuest mode="2" />
+  <SideQuest mode="3" />    
+  <SideQuest mode="4" scene="COM2_NORMAL_2"/>  
+  <SideQuest mode="5" />
+  <SideQuest mode="1" />
+  <SideQuest mode="2" />
+  <SideQuest mode="3" />
+  <SideQuest mode="1" />
+  <SideQuest mode="2" />
+  <SideQuest mode="3" />    
+  <SideQuest mode="4" scene="COM2_NORMAL_3"/>  
+  <SideQuest mode="5" />   
+  <SideQuest mode="1" />
+  <SideQuest mode="2" />
+  <SideQuest mode="3" />
+  <SideQuest mode="1"/>
+  <SideQuest mode="2" />
+  <SideQuest mode="3" />    
+  <SideQuest mode="4" scene="COM2_HARD_1"/>  
+  <SideQuest mode="5" />   
+</SideQuestCfg>

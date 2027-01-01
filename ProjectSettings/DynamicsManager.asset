@@ -1,0 +1,47 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!55 &1
+PhysicsManager:
+  m_ObjectHideFlags: 0
+  m_Gravity: {x: 0, y: -20, z: 0}
+  m_DefaultMaterial: {fileID: 0}
+  m_BounceThreshold: 2
+  m_SleepVelocity: 0.15
+  m_SleepAngularVelocity: 0.14
+  m_MaxAngularVelocity: 7
+  m_MinPenetrationForPenalty: 0.01
+  m_SolverIterationCount: 6
+  m_RaycastsHitTriggers: 1
+  m_LayerCollisionMatrix:
+  - 2340834536
+  - 2281701608
+  - 2281701608
+  - 4294967295
+  - 2281701608
+  - 4294967295
+  - 4294967295
+  - 4294967295
+  - 2281701608
+  - 2415320296
+  - 2382609129
+  - 2408562409
+  - 2345631464
+  - 2345663720
+  - 2281714409
+  - 2340826856
+  - 2340830440
+  - 2340667113
+  - 2382478057
+  - 2340436200
+  - 2281702120
+  - 2281702120
+  - 2281714408
+  - 2383133417
+  - 2383133417
+  - 2341453545
+  - 2307133160
+  - 4294967295
+  - 2281701608
+  - 2281701608
+  - 2281701608
+  - 4294967295

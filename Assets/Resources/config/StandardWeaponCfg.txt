@@ -1,0 +1,8 @@
+<StandardWeaponCfg>
+  <StandardWeaponDps levelRange="1" base="30" para="1.32" />
+  <StandardWeaponDps levelRange="5" base="90" para="1.38" />
+  <StandardWeaponPrice levelRange="1" base="500" para="2.2" />
+  <StandardWeaponPrice levelRange="5" base="5000" para="1.2" />
+  <StandardWeaponVoucher levelRange="1" base="25" para="3.4" />
+  <StandardWeaponVoucher levelRange="5" base="1000" para="1.1" />
+</StandardWeaponCfg>

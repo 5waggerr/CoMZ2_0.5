@@ -1,0 +1,48 @@
+<EnemyWaveCfg>
+
+  <WaveBoss level="3">
+    <enemy type="Zombie" count="3" spawn="grave"/>
+    <enemy type="Nurse" count="1" spawn="grave"/>
+    <enemy type="Zombie" count="1" spawn="nest"/>
+    <enemy type="Nurse" count="1" spawn="nest"/>	
+  </WaveBoss>
+
+  <WaveBoss level="3">
+    <enemy type="Zombie" count="3" spawn="grave"/>
+    <enemy type="Nurse" count="2" spawn="grave"/>
+    <enemy type="Zombie" count="2" spawn="nest"/>
+    <enemy type="Nurse" count="2" spawn="nest"/>	
+  </WaveBoss>
+  
+  <WaveBoss level="30">
+    <enemy type="Zombie" count="3" spawn="grave"/>
+    <enemy type="Nurse" count="2" spawn="grave"/>
+    <enemy type="Clown" count="2" spawn="nest"/>
+    <enemy type="Zombie" count="1" spawn="nest"/>
+    <enemy type="Zombie" count="2" spawn="nest"/>	
+    <enemy type="Nurse" count="1" spawn="nest"/>	
+  </WaveBoss>
+  
+  <WaveBoss level="30">
+    <enemy type="Zombie" count="3" spawn="grave"/>
+    <enemy type="Nurse" count="3" spawn="grave"/>
+    <enemy type="Zombie" count="2" spawn="nest"/>
+    <enemy type="Clown" count="2" spawn="nest"/>
+    <enemy type="Boomer" count="1" spawn="nest"/>	
+    <enemy type="Boomer" count="1" spawn="nest"/>	
+  </WaveBoss>
+
+  <WaveBoss level="30">
+    <enemy type="Zombie" count="4" spawn="grave"/>
+    <enemy type="Nurse" count="2" spawn="grave"/>
+    <enemy type="Zombie" count="2" spawn="nest"/>
+    <enemy type="Boomer" count="1" spawn="nest"/>
+    <enemy type="Clown" count="1" spawn="nest"/>	
+    <enemy type="Nurse" count="2" spawn="nest"/>	
+  </WaveBoss>
+  
+  
+    
+  
+  
+</EnemyWaveCfg>

@@ -1,0 +1,17 @@
+public enum UI_WEAPON_ID
+{
+	ID_NONE = 0,
+	ID_MP5 = 1,
+	ID_M16 = 2,
+	ID_AK47 = 3,
+	ID_GATLIN = 4,
+	ID_WINCHE = 5,
+	ID_XM1014 = 6,
+	ID_RPG = 7,
+	ID_PGM = 8,
+	ID_44MAGNUM = 9,
+	ID_BASEBALL = 10,
+	ID_MEDICINE = 11,
+	ID_SHIELD = 12,
+	ID_CHAINSAW = 13
+}

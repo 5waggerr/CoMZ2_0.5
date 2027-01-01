@@ -1,0 +1,151 @@
+<WeaponConfig>
+  <!--MP5-->
+  <Weapon weapon_name="MP5" type="Rifle" moveSpeedDrag="0.5" voucherWeapon="0" price="0" showName="MP5"
+          voucherBulletShop="0" voucherBulletBattle="1" battleButtleCountRatio ="1" battleButtlePriceRatio ="1" 
+          bulletVoucherPrice="20" bulletCashPrice="200" initBullet="400" buyBulletCount="500" IntensifierDropWeight="6" 
+          maxLevel="10" basePrice="2500" upPriceRatio="1" AfterFireTime="1" ComboBase="0.6" 
+          stretchRange="1" stretchRangeRun="5" AutoLock="1" Recoil="10"
+          existState ="2" secondaryWeapon="0" owner="All" dmgRatio="1">
+    <Frequency base="0.15" max="0.12" />
+    <stretchMaxRange base="20" max="10" />
+    <Clip base="200" max="500" />
+  </Weapon>
+  <!--Winchester1200-->
+  <Weapon weapon_name="Winchester1200" type="ShotGun" moveSpeedDrag="0.5" voucherWeapon="0" price ="1500" showName="Winchester1200"
+          voucherBulletShop="0" voucherBulletBattle="1" battleButtleCountRatio ="1" battleButtlePriceRatio ="1" 
+          bulletVoucherPrice="20" bulletCashPrice="400" initBullet ="120" buyBulletCount="120" IntensifierDropWeight="6"
+          maxLevel="10" basePrice="3000" upPriceRatio="1.2" AfterFireTime="1" ComboBase="1"
+          stretchRange="2" stretchRangeRun="5" AutoLock="0" Recoil="25"
+          existState ="0" secondaryWeapon="0" owner="All" dmgRatio="1.2">
+    <Frequency base="1.2" max="0.8" />
+    <stretchMaxRange base="25" max="10" />
+    <Clip base="80" max="160" />
+    <Ex fireRange="8" />
+  </Weapon>
+  <!--M16-->
+  <Weapon weapon_name="M16" type="Rifle" moveSpeedDrag="0.5" voucherWeapon="0" price="5000" showName="M16"
+          voucherBulletShop="0" voucherBulletBattle="1" battleButtleCountRatio ="1" battleButtlePriceRatio ="1" 
+          bulletVoucherPrice="20" bulletCashPrice="210" initBullet="400" buyBulletCount="400" IntensifierDropWeight="6"
+          maxLevel="10" basePrice="3000" upPriceRatio="1.4" AfterFireTime="1" ComboBase="0.8"
+          stretchRange="1" stretchRangeRun="5" AutoLock="1" Recoil="10"
+          existState ="0" secondaryWeapon="0" owner="All" dmgRatio="1.4">
+    <Frequency base="0.16" max="0.13" />
+    <stretchMaxRange base="20" max="10" />
+    <Clip base="200" max="500" />	
+  </Weapon>
+  <!--Xm1014-->
+  <Weapon weapon_name="Xm1014" type="ShotGun" moveSpeedDrag="0.5" voucherWeapon="0" price ="8000" showName="Xm1014"
+          voucherBulletShop="0" voucherBulletBattle="1" battleButtleCountRatio ="1" battleButtlePriceRatio ="1" 
+          bulletVoucherPrice="20" bulletCashPrice="670" initBullet ="160" buyBulletCount="120" IntensifierDropWeight="6"
+          maxLevel="10" basePrice="3000" upPriceRatio="1.6" AfterFireTime="1" ComboBase="1"
+          stretchRange="2" stretchRangeRun="5" AutoLock="0" Recoil="25"
+          existState ="0" secondaryWeapon="0" owner="All" dmgRatio="1.6">
+    <Frequency base="0.8" max="0.4" />
+    <stretchMaxRange base="25" max="10" />
+    <Clip base="80" max="160" />
+    <Ex fireRange="8" />	
+  </Weapon>
+  <!--AK47-->
+  <Weapon weapon_name="AK47" type="Rifle" moveSpeedDrag="0.5" voucherWeapon="0" price="12000"  showName="AK47"
+          voucherBulletShop="0" voucherBulletBattle="1" battleButtleCountRatio ="1" battleButtlePriceRatio ="1" 
+          bulletVoucherPrice="20" bulletCashPrice="270" initBullet="400" buyBulletCount="400" IntensifierDropWeight="6" 
+          maxLevel="10" basePrice="3000" upPriceRatio="1.8" AfterFireTime="1" ComboBase="0.8" 
+          stretchRange="1" stretchRangeRun="5" AutoLock="1" Recoil="10"
+          existState ="0" secondaryWeapon="0" owner="All" dmgRatio="1.8">
+    <Frequency base="0.16" max="0.13" />
+    <stretchMaxRange base="20" max="10" />
+    <Clip base="200" max="500" />
+  </Weapon>
+  <!--Gatlin-->
+  <Weapon weapon_name="Gatlin" type="Gatlin" moveSpeedDrag="2" voucherWeapon="0" price="50000" showName="Gatling"
+          voucherBulletShop="0" voucherBulletBattle="1" battleButtleCountRatio ="1" battleButtlePriceRatio ="1" 
+          bulletVoucherPrice="50" bulletCashPrice="550" initBullet="700" buyBulletCount="500" IntensifierDropWeight="6"
+          maxLevel="10" basePrice="3000" upPriceRatio="3" AfterFireTime="1" ComboBase="0.8"
+          stretchRange="5" stretchRangeRun="8" AutoLock="0" Recoil="15"
+          existState ="0" secondaryWeapon="0" owner="All" dmgRatio="3">
+    <Frequency base="0.14" max="0.1" />
+    <stretchMaxRange base="25" max="15" />
+    <Clip base="500" max="1000" />
+  </Weapon>
+  <!--RPG-->
+  <Weapon weapon_name="RPG" type="RPG" moveSpeedDrag="1.5" voucherWeapon="0" price="80000" showName="RPG-7"
+          voucherBulletShop="0" voucherBulletBattle="1" battleButtleCountRatio ="1" battleButtlePriceRatio ="1" 
+          bulletVoucherPrice="70" bulletCashPrice="850" initBullet="60" buyBulletCount="50" IntensifierDropWeight="6"
+          maxLevel="10" basePrice="3000" upPriceRatio="5" AfterFireTime="1" ComboBase="2"
+          stretchRange="5" stretchRangeRun="8" AutoLock="0" Recoil="10"
+          existState ="0" secondaryWeapon="0" owner="All" dmgRatio="5">
+    <Frequency base="1.2" max="0.9" />
+    <stretchMaxRange base="1" max="1" />
+    <Clip base="1" max="1" />
+    <Ex explodeRange="5" />	
+  </Weapon>
+  <!--PGM-->
+  <Weapon weapon_name="PGM" type="PGM" moveSpeedDrag="1.5" voucherWeapon="0" price="100000" showName="PGM"
+          voucherBulletShop="0" voucherBulletBattle="1" battleButtleCountRatio ="1" battleButtlePriceRatio ="1" 
+          bulletVoucherPrice="80" bulletCashPrice="1800" initBullet="120" buyBulletCount="100" IntensifierDropWeight="6"
+          maxLevel="10" basePrice="3000" upPriceRatio="5" AfterFireTime="1" ComboBase="2"
+          stretchRange="5" stretchRangeRun="8" AutoLock="0" Recoil="10"
+          existState ="0" secondaryWeapon="0" owner="All" dmgRatio="5">
+    <Frequency base="1.5" max="0.9" />
+    <stretchMaxRange base="1" max="1" />
+    <Clip base="100" max="400" />
+    <Ex explodeRange="5" />
+  </Weapon>
+  <!--44Magnum-->
+  <Weapon weapon_name="44Magnum" type="Pistol" moveSpeedDrag="0" voucherWeapon="1" price="0" showName="44MAGNUM"
+          voucherBulletShop="0" voucherBulletBattle="0" battleButtleCountRatio ="1" battleButtlePriceRatio ="1" 
+          bulletVoucherPrice="1" bulletCashPrice="2000" initBullet="800" buyBulletCount="100" IntensifierDropWeight="6"
+          maxLevel="10" basePrice="3000" upPriceRatio="2" AfterFireTime="1" ComboBase="2"
+          stretchRange="5" stretchRangeRun="8" AutoLock="1" Recoil="25"
+          existState ="2" secondaryWeapon="1" owner="Cowboy" dmgRatio="3">
+    <Frequency base="0.9" max="0.9" />
+    <stretchMaxRange base="25" max="25" />
+    <Clip base="12" max="70" />
+  </Weapon>
+  <!--Chainsaw-->
+  <Weapon weapon_name="Chainsaw" type="Saw" moveSpeedDrag="0" voucherWeapon="1" price ="0" showName="Chainsaw"
+          voucherBulletShop="0" voucherBulletBattle="0" battleButtleCountRatio ="1" battleButtlePriceRatio ="1" 
+          bulletVoucherPrice="1" bulletCashPrice="1000" initBullet ="0" buyBulletCount="10" IntensifierDropWeight="6"
+          maxLevel="10" basePrice="3000" upPriceRatio="1" AfterFireTime="1" ComboBase="2"
+          stretchRange="5" stretchRangeRun="8" AutoLock="0" Recoil="10"
+          existState ="2" secondaryWeapon="1" owner="Human" dmgRatio="3">
+    <Frequency base="0.86" max="0.86" />
+    <stretchMaxRange base="1" max="1" />
+    <Clip base="12" max="70" />
+  </Weapon>
+  <!--Baseball-->
+  <Weapon weapon_name="Baseball" type="Baseball" moveSpeedDrag="0" voucherWeapon="1" price ="0" showName="Baseball Bat"
+          voucherBulletShop="0" voucherBulletBattle="0" battleButtleCountRatio ="1" battleButtlePriceRatio ="1" 
+          bulletVoucherPrice="1" bulletCashPrice="1000" initBullet ="0" buyBulletCount="10" IntensifierDropWeight="6"
+          maxLevel="10" basePrice="3000" upPriceRatio="1.4" AfterFireTime="1" ComboBase="2"
+          stretchRange="5" stretchRangeRun="8" AutoLock="0" Recoil="10"
+          existState ="2" secondaryWeapon="1" owner="Mike" dmgRatio="3">
+    <Frequency base="0.88" max="0.88" />
+    <stretchMaxRange base="1" max="1" />
+    <Clip base="12" max="70" />
+  </Weapon>
+  <!--Medicine-->
+  <Weapon weapon_name="Medicine" type="Medicine" moveSpeedDrag="0" voucherWeapon="1" price ="0" showName="Medical Kit"
+          voucherBulletShop="0" voucherBulletBattle="0" battleButtleCountRatio ="1" battleButtlePriceRatio ="1" 
+          bulletVoucherPrice="1" bulletCashPrice="1000" initBullet ="2" buyBulletCount="1" IntensifierDropWeight="6"
+          maxLevel="10" basePrice="3000" upPriceRatio="1" AfterFireTime="1" ComboBase="2"
+          stretchRange="5" stretchRangeRun="8" AutoLock="0" Recoil="10"
+          existState ="2" secondaryWeapon="1" owner="Doctor" dmgRatio="1">
+    <Frequency base="1" max="1" />
+    <stretchMaxRange base="10" max="10" />
+    <Clip base="1" max="4" />
+    <Ex base="1000" max="2000" healRange="6" priceBase="25" priceMax="300" />
+  </Weapon>
+  <!--Shield-->
+  <Weapon weapon_name="Shield" type="Shield" moveSpeedDrag="2" voucherWeapon="1" price ="0" showName="Police Shield"
+          voucherBulletShop="0" voucherBulletBattle="0" battleButtleCountRatio ="1" battleButtlePriceRatio ="1" 
+          bulletVoucherPrice="1" bulletCashPrice="1000" initBullet ="100" buyBulletCount="10" IntensifierDropWeight="6"
+          maxLevel="10" basePrice="3000" upPriceRatio="1" AfterFireTime="1" ComboBase="2"
+          stretchRange="5" stretchRangeRun="8" AutoLock="0" Recoil="10"
+          existState ="2" secondaryWeapon="1" owner="Swat" dmgRatio="1">
+    <Frequency base="1" max="1" />
+    <stretchMaxRange base="10" max="10" />
+    <Clip base="500" max="1500" />
+    <Ex priceBase="25" priceMax="300" />
+  </Weapon>
+</WeaponConfig>

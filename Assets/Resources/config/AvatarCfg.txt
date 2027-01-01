@@ -1,0 +1,71 @@
+<AvatarConfig>
+  <!--角色战斗Combo效果-->
+  <AvatarCombo level="1" DmgRatio="1.2" RateRatio="1.0" />
+  <AvatarCombo level="2" DmgRatio="1" RateRatio="1.5" />
+  <AvatarCombo level="3" DmgRatio="1.2" RateRatio="1.5" />
+  <!--角色升级战斗次数配置-->
+  <AvatarExp levelRange="1" ParaA="1" ParaB="0.5" />
+  <AvatarExp levelRange="5" ParaA="3" ParaB="1.27" />
+  <AvatarExp levelRange="15" ParaA="15.73" ParaB="2.2" />
+  <AvatarExp levelRange="30" ParaA="48.74" ParaB="3.36" />
+  <!--Human-->
+  <Avatar avatar_name="Human" type="Human" voucherAvatar="0" price="0" 
+          basePrice="0" upPriceFactor="0" maxLevel="30" showName="Joe Blo"
+          existState ="2" secondaryWeapon="Chainsaw" reloadRatio="1.4" fixVal="1">
+    <HP base="400" max="2000" />
+    <Speed base="6.8" max="6.8" />
+    <Damage base="10" max="100" />
+    <Armor base="1" max="30" />
+    <Ex base="0.2" max="0.13" />
+    <SecondWeapon level="0" weapon="0" />
+    <SecondWeapon level="0" weapon="0" />
+  </Avatar>
+  <!--Swat-->
+  <Avatar avatar_name="Swat" type="Swat" voucherAvatar="1" price="3000"
+          basePrice="0" upPriceFactor="0" maxLevel="30" showName="Hardy"
+          existState ="0" secondaryWeapon="Shield" reloadRatio="1.6" fixVal="1.12">
+    <HP base="500" max="2450" />
+    <Speed base="7" max="7" />
+    <Damage base="14" max="140" />
+    <Armor base="1" max="30" />
+    <Ex base="0.2" max="0.13" />
+    <SecondWeapon level="0" weapon="0" />
+    <SecondWeapon level="0" weapon="0" />
+  </Avatar>
+  <!--Mike-->
+  <Avatar avatar_name="Mike" type="Mike" voucherAvatar="1" price="600"
+          basePrice="0" upPriceFactor="0" maxLevel="30" showName="Mike"
+          existState ="0" secondaryWeapon="Baseball" reloadRatio="1.2" fixVal="1.1">
+    <HP base="480" max="2400" />
+    <Speed base="7.6" max="7.6" />
+    <Damage base="16" max="160" />
+    <Armor base="1" max="30" />
+    <Ex base="0.2" max="0.13" />
+    <SecondWeapon level="0" weapon="0" />
+    <SecondWeapon level="0" weapon="0" />
+  </Avatar>
+  <!--Cowboy-->
+  <Avatar avatar_name="Cowboy" type="Cowboy" voucherAvatar="1" price="1300"
+          basePrice="0" upPriceFactor="0" maxLevel="30" showName="Hubert"
+          existState ="0" secondaryWeapon="44Magnum" reloadRatio="1.7" fixVal="1.05">
+    <HP base="440" max="2200" />
+    <Speed base="7.4" max="7.4" />
+    <Damage base="20" max="200" />
+    <Armor base="1" max="30" />
+    <Ex base="0.2" max="0.13" />
+    <SecondWeapon level="0" weapon="0" />
+    <SecondWeapon level="0" weapon="0" />
+  </Avatar>	
+  <!--Doctor-->
+  <Avatar avatar_name="Doctor" type="Doctor" voucherAvatar="1" price="6200"
+          basePrice="0" upPriceFactor="0" maxLevel="30" showName="Dr. Galen"
+          existState ="0" secondaryWeapon="Medicine" reloadRatio="1.5" fixVal="1.25">
+    <HP base="630" max="2600" />
+    <Speed base="6.8" max="6.8" />
+    <Damage base="13" max="130" />
+    <Armor base="1" max="30" />
+    <Ex base="0.2" max="0.13" />
+    <SecondWeapon level="0" weapon="0" />
+    <SecondWeapon level="0" weapon="0" />
+  </Avatar>
+</AvatarConfig>
